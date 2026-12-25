@@ -1,33 +1,29 @@
-# Hi, I'm Tahir 👋
+[![itahir.dev — Front-end, email and automation](./github-banner.png)](https://itahir.dev/)
 
-**Frontend, Email & Automation Developer**
+# Hi, I'm Tahir
 
-I build reliable digital systems — from responsive frontend experiences and sophisticated HTML email systems to business automations connecting APIs, CRMs and everyday tools.
+I'm an independent developer based in Pakistan. Since 2012, I've worked with creative agencies and businesses on websites, HTML email and workflow automation.
 
-### What I work on
+[Portfolio](https://itahir.dev/) · [LinkedIn](https://www.linkedin.com/in/tahirk1/) · [Upwork](https://www.upwork.com/freelancers/~01e9fac2f8845088ac) · [Email me](mailto:tahir@itahir.dev)
 
-- Frontend development with HTML, CSS, JavaScript, React and Next.js
-- Responsive HTML email development and complex dynamic/personalized email systems
-- Shopify, WordPress, Elementor and Squarespace implementation
-- Business automation with n8n, Zapier, APIs and webhooks
-- CRM and workflow integrations
-- Digital production and design-to-code implementation
+## What I build
 
-### Current focus
+- **HTML email systems** — I build templates that marketing teams can edit and rearrange without touching HTML. One personalised email used more than 30 conditions to choose content based on customer data.
+- **Front-end and Shopify** — I turn Figma designs into responsive pages, reusable React components and custom Shopify sections.
+- **Workflow automation** — I connect forms, spreadsheets and CRMs using n8n, Zapier, webhooks and JavaScript. One workflow connected Typeform submissions to Google Sheets and automated follow-up emails.
 
-I'm currently going deeper into workflow automation, API integrations and AI-assisted business systems — building practical solutions that remove repetitive work rather than adding more complexity.
+## Behind [itahir.dev](https://itahir.dev/)
 
-### Selected technologies
+I built my portfolio with React, TypeScript and Vite. The interactive shapes use Three.js and custom GLSL shaders, with GSAP and Lenis handling motion and scrolling.
 
-`HTML` `CSS` `JavaScript` `React` `Next.js` `n8n` `Zapier` `APIs` `Klaviyo` `Mailchimp` `Shopify` `WordPress`
+One tricky detail was getting touch gestures right. Dragging a shape should rotate it without moving the page, while a swipe outside the shape should scroll normally.
 
-### A little about my background
+## Tools I use
 
-I've spent 13+ years working with agencies, businesses and international clients across frontend development, email development, digital production and automation.
+| Area | Tools |
+| --- | --- |
+| Front-end | JavaScript, TypeScript, React, Next.js, CSS, Shopify Liquid |
+| Email | HTML, MJML, Mailchimp, Klaviyo, Campaign Monitor, CleverReach |
+| Automation | n8n, Zapier, Make, REST APIs, webhooks |
 
-A large part of my work has involved taking designs, requirements and business problems and turning them into production-ready digital solutions.
-
-### Connect
-
-- LinkedIn: linkedin.com/in/tahirk1
-- Email: tahir.k.dev@gmail.com
+I'm available for freelance projects and ongoing agency partnerships. [Tell me about your project](mailto:tahir@itahir.dev).
